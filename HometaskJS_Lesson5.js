@@ -1,11 +1,13 @@
-let x = 'sffd';//Number(prompt("Введіть число"));
-let y = 5;//Number(prompt("Введіть ступінь"));
+let x = 0; //Number(prompt("Введіть число"));
+let y = -5;//Number(prompt("Введіть ступінь"));
 	
 	function getValidationStatus(x,y) {
 	  let resultCheck = "";
 	  if (typeof (x) !== 'number'||isNaN(x)){    
 	    resultCheck = "X - помилка";
+		console.log (typeof(x));
 		console.log (resultCheck, "X - Не число, введіть коректний параметр");
+		return resultCheck;
 	     }
 	
 	  if (typeof (y) !== 'number'||isNaN(y)) {       
@@ -13,7 +15,7 @@ let y = 5;//Number(prompt("Введіть ступінь"));
 		 console.log (resultCheck);
 	     return resultCheck;
 	     }	     
-	  if (y === 0){      
+	  if (y === 0) {   
 	     resultCheck = "Нуль"
 		 console.log (resultCheck);
 	     return resultCheck;
@@ -32,6 +34,10 @@ let y = 5;//Number(prompt("Введіть ступінь"));
 	
 	function pow(x, y){
 		let result = '1';
+		if (x==0) {
+			result = 0;
+			return result; ;
+		}		
 	   switch (getValidationStatus(x,y)){
 		case "X - помилка":
 		  result ="Основа Х -не число";
@@ -44,9 +50,8 @@ let y = 5;//Number(prompt("Введіть ступінь"));
 	    case  "Від'ємне число":
 	      y=-y;
 	      for (let i=1; i<=y; i++){
-	      result *= x;
-	      
-	      console.log ("Result is") + result
+	      result *= x;	      
+	      //console.log ("Result is") + result
           }
           result = 1/result
 	      return result;
