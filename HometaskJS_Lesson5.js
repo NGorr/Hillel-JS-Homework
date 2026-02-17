@@ -1,4 +1,4 @@
-let x = 0; //Number(prompt("Введіть число"));
+let x = 0.5; //Number(prompt("Введіть число"));
 let y = -5;//Number(prompt("Введіть ступінь"));
 	
 	function getValidationStatus(x,y) {
@@ -21,12 +21,12 @@ let y = -5;//Number(prompt("Введіть ступінь"));
 	     return resultCheck;
 	    }
 	  if (y<0 === true){
-	      resultCheck = "Від'ємне число";
+	      resultCheck = "Y-Від'ємне число";
 		  console.log (resultCheck);
 	      return resultCheck;
 	    }
 	   if (y<0 === false){
-	      resultCheck = "Додатне число";
+	      resultCheck = "Y-Додатне число";
 		  console.log (resultCheck);  
 	      return resultCheck;
 	    }
@@ -47,7 +47,7 @@ let y = -5;//Number(prompt("Введіть ступінь"));
 	      return result;
 	    case  "Нуль":
 	      return  1;
-	    case  "Від'ємне число":
+	    case  "Y-Від'ємне число":
 	      y=-y;
 	      for (let i=1; i<=y; i++){
 	      result *= x;	      
@@ -56,7 +56,7 @@ let y = -5;//Number(prompt("Введіть ступінь"));
           result = 1/result
 	      return result;
 	      
-	    case "Додатне число":
+	    case "Y-Додатне число":
 	      for (let i=1; i<=y; i++){
 	      result *= x;      	      
 	      }
